@@ -3,11 +3,13 @@
 from google import genai
 from dotenv import load_dotenv
 
-# Load API credentials from a local .env file (e.g., GOOGLE_API_KEY).
+# Load API credentials from a local .env file (GEMINI_API_KEY).
 load_dotenv()
 
-# Instantiate the Gemini client once and send a quick hello prompt.
+# Instantiate the Gemini client 
 client = genai.Client()
+
+# Make a simple content generation request
 response = client.models.generate_content(
     model="gemini-2.0-flash",
     contents="Hello, how are you",
